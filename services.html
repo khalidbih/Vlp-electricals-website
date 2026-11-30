@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 
@@ -22,7 +21,8 @@
         <h1>VLP Electricals Ltd</h1>
         <p>Reliable Electrical Services</p>
 
-        <nav class="navigation">
+        <!-- Main navigation -->
+        <nav class="navigation" aria-label="Main navigation">
             <a href="index.html">Home</a>
             <a href="about.html">About</a>
             <a href="services.html">Our Services</a>
@@ -35,15 +35,21 @@
 
     <main>
 
-        <!-- Background photograph -->
+        <!-- Hero image -->
         <section class="hero-image">
+
             <img
-                src="image/jarmoluk-electrician-1080561.jpg"
-                alt="Electrician carrying out electrical work">
+                src="image/services-1200.webp"
+                alt="Electrician fitting a wall socket"
+                width="1200"
+                height="798"
+                fetchpriority="high"
+                decoding="async">
+
         </section>
 
 
-        <!-- Services introduction -->
+        <!-- Introduction -->
         <section class="introduction">
 
             <p class="location-label">
@@ -53,249 +59,217 @@
             <h2>Our Electrical Services</h2>
 
             <p>
-                VLP Electricals Ltd provides a range of electrical
-                services for homes and businesses across Manchester
-                and the surrounding areas.
-            </p>
-
-            <p>
-                Explore our services below to find out more about
-                how we can help with your electrical requirements.
+                VLP Electricals Ltd provides a range of electrical services
+                for homes and businesses. Read about each service below, or
+                get in touch to discuss your requirements.
             </p>
 
             <a href="contact.html" class="button">
-                     Request a Quote
+                Request a Quote
             </a>
+
         </section>
+        <!-- Service menu -->
+        <nav class="service-menu" aria-label="Our services">
 
+            <h2>Choose a Service</h2>
 
-        <!-- Service navigation -->
-        <section class="content-section">
-
-            <h2>Explore Our Services</h2>
-
-            <p class="section-intro">
-                Select a service to find out more.
-            </p>
-
-            <ul class="service-list">
-
-                <li>
-                    <a href="#installations" class="service-button">
-                        Electrical Installations
-                    </a>
-                </li>
-
-                <li>
-                    <a href="#repairs" class="service-button">
-                        Electrical Repairs
-                    </a>
-                </li>
-
-                <li>
-                    <a href="#fault-finding" class="service-button">
-                        Fault Finding
-                    </a>
-                </li>
-
-                <li>
-                    <a href="#lighting" class="service-button">
-                        Lighting Installation
-                    </a>
-                </li>
-
-                <li>
-                    <a href="#maintenance" class="service-button">
-                        Electrical Maintenance
-                    </a>
-                </li>
-
-                <li>
-                    <a href="#rewiring" class="service-button">
-                        Rewiring
-                    </a>
-                </li>
-
-                <li>
-                    <a href="#fuse-board" class="service-button">
-                        Fuse Board Replacement
-                    </a>
-                </li>
-
+            <ul>
+                <li><a href="#installations">Electrical Installations</a></li>
+                <li><a href="#repairs">Electrical Repairs</a></li>
+                <li><a href="#fault-finding">Fault Finding</a></li>
+                <li><a href="#lighting">Lighting Installation</a></li>
+                <li><a href="#maintenance">Electrical Maintenance</a></li>
+                <li><a href="#rewiring">Rewiring</a></li>
+                <li><a href="#fuse-board">Fuse Board Replacement</a></li>
             </ul>
 
-        </section>
+        </nav>
 
-
-        <!-- 1. Electrical Installations -->
-        <section id="installations" class="content-section service-detail">
+                <!-- Electrical Installations -->
+        <section id="installations" class="content-section service-section">
 
             <h2>Electrical Installations</h2>
 
             <p>
-                Whether you are improving your home or making changes
-                to a business property, electrical installations
-                need to be carefully planned and carried out.
+                Whether you are extending a property, converting a space or
+                fitting out new premises, a good electrical installation is
+                the foundation of a safe and practical building. We carry out
+                installations for homes and businesses across Manchester and
+                the surrounding areas.
             </p>
 
-            <p>
-                VLP Electricals Ltd offers electrical installation
-                services to meet different property and customer
-                requirements.
-            </p>
+            <h3>What we can help with</h3>
+
+            <ul class="service-points">
+                <li>New sockets, switches and additional circuits</li>
+                <li>Electrical work for extensions and conversions</li>
+                <li>Outdoor sockets and garden power</li>
+                <li>Electrical fit-outs for shops, offices and other business premises</li>
+            </ul>
 
             <p>
-                Get in touch to discuss your installation project
-                and the work you require.
+                Get in touch to describe your project and we can discuss
+                what is needed.
             </p>
 
             <a href="contact.html" class="button">
-                  Enquire About Rewiring
+                Enquire About Electrical Installations
             </a>
+
         </section>
 
 
-        <!-- 2. Electrical Repairs -->
-        <section id="repairs" class="content-section service-detail">
+        <!-- Electrical Repairs -->
+        <section id="repairs" class="content-section service-section">
 
             <h2>Electrical Repairs</h2>
 
             <p>
-                Electrical problems can affect the safety,
-                comfort and everyday use of your property.
-                Identifying and addressing faults is important.
+                When something stops working, you want it put right quickly
+                and properly. We inspect the problem, explain what we have
+                found and carry out the repair needed, so you are not left
+                guessing.
             </p>
 
-            <p>
-                VLP Electricals Ltd offers electrical repair
-                services for a range of problems in residential
-                and business properties.
-            </p>
+            <h3>What we can help with</h3>
+
+            <ul class="service-points">
+                <li>Sockets and switches that are loose, damaged or not working</li>
+                <li>Lights that fail to turn on or keep going out</li>
+                <li>Faulty circuits and power loss to part of a property</li>
+                <li>Replacing worn or damaged electrical fittings</li>
+            </ul>
 
             <p>
-                Whether you are experiencing faulty electrical
-                equipment, damaged fittings or other electrical
-                issues, get in touch to discuss the problem.
+                If you are not sure what the problem is, contact us and
+                describe what is happening.
             </p>
 
             <a href="contact.html" class="button">
-                 Enquire About Rewiring
+                Enquire About Electrical Repairs
             </a>
 
         </section>
 
 
-        <!-- 3. Fault Finding -->
-        <section id="fault-finding" class="content-section service-detail">
+        <!-- Fault Finding -->
+        <section id="fault-finding" class="content-section service-section">
 
-            <h2>Electrical Fault Finding</h2>
-
-            <p>
-                Electrical faults are not always easy to identify.
-                Recurring problems can sometimes indicate an
-                underlying issue with an electrical installation
-                or equipment.
-            </p>
+            <h2>Fault Finding</h2>
 
             <p>
-                Common warning signs include:
+                Some electrical problems are not obvious. A circuit may keep
+                tripping, or power may cut out for no clear reason. Fault
+                finding means testing the installation step by step to
+                trace the cause, rather than replacing parts and hoping
+                for the best.
             </p>
 
-            <ul>
-                <li>Frequently tripping circuit breakers.</li>
-                <li>Lights that flicker or dim unexpectedly.</li>
-                <li>Electrical sockets or switches that stop working.</li>
-                <li>Unusual buzzing sounds from electrical equipment.</li>
-                <li>Electrical equipment that repeatedly loses power.</li>
+            <h3>Common problems we investigate</h3>
+
+            <ul class="service-points">
+                <li>Circuit breakers or fuses that keep tripping</li>
+                <li>Power cuts affecting one room or one circuit</li>
+                <li>Lights that flicker or dim for no clear reason</li>
+                <li>Sockets that have stopped working</li>
             </ul>
 
             <p>
-                Fault finding helps identify the source of an
-                electrical problem so that appropriate action
-                can be considered.
+                Once the cause is found, we explain what needs to be done
+                so you can decide how to go ahead.
             </p>
 
             <a href="contact.html" class="button">
-                Enquire About Rewiring
-           </a> 
+                Enquire About Fault Finding
+            </a>
 
         </section>
 
 
-        <!-- 4. Lighting Installation -->
-        <section id="lighting" class="content-section service-detail">
+        <!-- Lighting Installation -->
+        <section id="lighting" class="content-section service-section">
 
             <h2>Lighting Installation</h2>
 
             <p>
-                Good lighting can improve the appearance,
-                functionality and atmosphere of a property.
+                Good lighting changes how a space looks and how well it
+                works. We install and replace lighting in homes and
+                businesses, from a single new fitting to a full lighting
+                layout for a room.
             </p>
+
+            <h3>What we can help with</h3>
+
+            <ul class="service-points">
+                <li>Ceiling downlights and spotlights</li>
+                <li>Replacing old or damaged light fittings</li>
+                <li>New lighting circuits and extra switches</li>
+                <li>Outdoor and security lighting</li>
+            </ul>
 
             <p>
-                VLP Electricals Ltd offers lighting installation
-                services for customers looking to install new
-                lighting or update existing lighting arrangements.
+                If you have a lighting project in mind, get in touch to
+                discuss your requirements.
             </p>
 
-            <p>
-                Whether you are considering indoor lighting,
-                outdoor lighting or upgrading existing fittings,
-                get in touch to discuss your requirements.
-            </p>
-
-           <a href="contact.html" class="button">
-                Enquire About Rewiring
-          </a>
+            <a href="contact.html" class="button">
+                Enquire About Lighting Installation
+            </a>
 
         </section>
 
 
-        <!-- 5. Electrical Maintenance -->
-        <section id="maintenance" class="content-section service-detail">
+        <!-- Electrical Maintenance -->
+        <section id="maintenance" class="content-section service-section">
 
             <h2>Electrical Maintenance</h2>
 
             <p>
-                Electrical maintenance plays an important role
-                in helping to keep electrical installations
-                operating safely and reliably.
+                Electrical systems wear over time, and small issues can
+                become bigger ones if they are left. Regular maintenance
+                helps keep your electrics working properly and helps spot
+                problems early. We provide routine checks and upkeep for
+                homes and business premises.
             </p>
 
-            <p>
-                Over time, electrical systems and equipment
-                can experience wear, damage or deterioration.
-                Addressing concerns early can help prevent
-                further problems.
-            </p>
+            <h3>What we can help with</h3>
+
+            <ul class="service-points">
+                <li>Routine checks of sockets, switches and lighting</li>
+                <li>Checking and tidying up existing wiring and fittings</li>
+                <li>Replacing parts that are worn or showing damage</li>
+                <li>Ongoing upkeep for business premises</li>
+            </ul>
 
             <p>
-                Contact VLP Electricals Ltd to discuss your
-                electrical maintenance requirements.
+                Contact us to talk about what your property needs.
             </p>
 
             <a href="contact.html" class="button">
-                Enquire About Rewiring
-           </a>
+                Enquire About Electrical Maintenance
+            </a>
 
         </section>
 
 
-        <!-- 6. Rewiring -->
-        <section id="rewiring" class="content-section service-detail">
+        <!-- Rewiring -->
+        <section id="rewiring" class="content-section service-section">
 
-            <h2>Electrical Rewiring</h2>
+            <h2>Rewiring</h2>
 
             <p>
-                Electrical wiring can deteriorate over time,
-                particularly in older properties. An outdated
-                electrical installation may require inspection
-                and, in some cases, rewiring.
+                Wiring does not last forever. In older properties it may no
+                longer be suitable for modern use, and replacing it can be
+                the safest option. We can look at your property and discuss
+                what work may be needed, whether that is a full rewire or
+                a smaller section of the property.
             </p>
 
             <h3>Possible signs that wiring needs attention</h3>
 
-            <ul>
+            <ul class="service-points">
+
                 <li>
                     <strong>Frequent Circuit Breaker Trips</strong>
                     <p>
@@ -317,7 +291,7 @@
                     <p>
                         Older wiring systems may need inspection
                         to establish whether they remain suitable
-                        for the property's electrical requirements.
+                        for modern use.
                     </p>
                 </li>
 
@@ -326,69 +300,66 @@
                     <p>
                         Burning smells, scorching or discolouration
                         around sockets and switches can indicate
-                        dangerous overheating.
+                        a serious problem.
                     </p>
                 </li>
 
             </ul>
 
             <p>
-                These warning signs do not automatically mean
-                a property needs rewiring, but they should be
+                If you notice any of these signs, they should be
                 investigated by a qualified electrician.
             </p>
 
-           <a href="contact.html" class="button">
-                Enquire About Rewiring
-           </a>        
+            <a href="contact.html" class="button">
+                Enquire About Electrical Rewiring
+            </a>
 
         </section>
 
 
-        <!-- 7. Fuse Board Replacement -->
-        <section id="fuse-board" class="content-section service-detail">
+        <!-- Fuse Board Replacement -->
+        <section id="fuse-board" class="content-section service-section">
 
             <h2>Fuse Board Replacement</h2>
 
             <p>
-                The fuse board, also known as a consumer unit,
-                is an important part of a property's electrical
-                installation.
+                The fuse board, also called a consumer unit, is the control
+                centre of your electrics. It protects the circuits in your
+                property and lets you switch them off safely. An older
+                or damaged board may need replacing, and modern boards
+                include safety features such as RCD protection.
             </p>
 
-            <p>
-                Older consumer units may need an assessment
-                to determine whether an upgrade or replacement
-                is appropriate.
-            </p>
+            <h3>Signs you may need a new fuse board</h3>
+
+            <ul class="service-points">
+                <li>An older board with rewirable fuses</li>
+                <li>Circuits that trip often</li>
+                <li>Visible damage, heat marks or a burning smell</li>
+                <li>Extra circuits being added that the board cannot handle</li>
+            </ul>
 
             <p>
-                A suitable modern consumer unit can provide
-                updated circuit protection, depending on the
-                design and equipment installed.
-            </p>
-
-            <p>
-                Contact VLP Electricals Ltd to discuss your
-                fuse board replacement requirements.
+                Get in touch and we can discuss your current setup and what
+                an upgrade would involve.
             </p>
 
             <a href="contact.html" class="button">
-                 Enquire About Rewiring
-            </a>   
+                Enquire About Fuse Board Replacement
+            </a>
 
         </section>
 
 
-        <!-- Final contact section -->
-        <section class="content-section contact-section">
+        <!-- Contact -->
+        <section id="contact" class="content-section contact-section">
 
-            <h2>Need an Electrician in Manchester?</h2>
+            <h2>Contact VLP Electricals Ltd</h2>
 
             <p>
-                Whatever your electrical requirements,
-                contact VLP Electricals Ltd to discuss
-                the work you need.
+                Have an electrical problem or planning a project?
+                Get in touch to discuss your requirements.
             </p>
 
             <div class="contact-buttons">
@@ -398,6 +369,7 @@
                 </a>
 
                 <p class="contact-email">
+
                     <strong>Email:</strong>
 
                     <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=aaelectricals09@gmail.com"
@@ -405,6 +377,7 @@
                        rel="noopener noreferrer">
                         aaelectricals09@gmail.com
                     </a>
+
                 </p>
 
             </div>
@@ -439,17 +412,17 @@
             <!-- Quick links -->
             <div class="footer-column">
 
-    <h3>Quick Links</h3>
+                <h3>Quick Links</h3>
 
-    <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="services.html">Our Services</a></li>
-        <li><a href="areas.html">Areas We Cover</a></li>
-        <li><a href="contact.html">Contact Us</a></li>
-    </ul>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Our Services</a></li>
+                    <li><a href="areas.html">Areas We Cover</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
 
-</div>
+            </div>
 
 
             <!-- Business hours -->

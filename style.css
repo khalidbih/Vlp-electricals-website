@@ -1,11 +1,12 @@
 /* =========================================================
-   WEBSITE STYLESHEET
-   Clean, consolidated version of the supplied style.css
+   WEBSITE STYLESHEET (cleaned version)
    ========================================================= */
 
 /* 1. Global settings */
 :root {
     --forest-green: #163F2E;
+    --mid-green: #2E7052;
+    --leaf-green: #71964D;
     --sage-green: #D3E6A0;
     --sage-dark: #B8D47C;
     --warm-white: #F6F7F0;
@@ -13,6 +14,7 @@
     --text-color: #26372D;
     --muted-color: #64748b;
     --border-color: #D8E2D8;
+    --footer-text: #D5DFE9;
 }
 
 * {
@@ -21,6 +23,12 @@
 
 html {
     scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
 }
 
 body {
@@ -65,7 +73,7 @@ body {
 }
 
 .navigation a:hover {
-    color: #71964D;
+    color: var(--leaf-green);
 }
 
 /* 4. Hero image */
@@ -93,7 +101,7 @@ body {
 }
 
 .location-label {
-    color: #71964D;
+    color: var(--leaf-green);
     font-size: 13px;
     font-weight: bold;
     letter-spacing: 1px;
@@ -113,6 +121,7 @@ body {
     padding: 35px;
     background-color: #FFFFFF;
     border-radius: 10px;
+    scroll-margin-top: 1rem;
 }
 
 .content-section h2 {
@@ -125,7 +134,7 @@ body {
     color: var(--muted-color);
 }
 
-/* 7. Services navigation and buttons */
+/* 7. Services: homepage buttons */
 .service-list {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -184,34 +193,102 @@ body {
     color: var(--forest-green);
 }
 
-/* Individual service sections on services.html */
-.service-detail {
-    margin: 35px auto;
-    padding: 40px;
-    border-left: 5px solid var(--sage-green);
-    border-radius: 10px;
-    background-color: #FFFFFF;
-    scroll-margin-top: 25px;
+/* 7b. Services page: menu at the top */
+.service-menu {
+    max-width: 1000px;
+    margin: 2rem auto;
+    padding: 0 1.25rem;
+    text-align: center;
 }
 
-.service-detail h2 {
-    padding-bottom: 15px;
-    border-bottom: 2px solid var(--soft-green);
-    color: var(--forest-green);
-    font-size: 27px;
-}
-
-.service-detail h3 {
+.service-menu h2 {
+    margin: 0 0 1rem;
     color: var(--forest-green);
 }
 
-.service-detail p,
-.service-detail li {
+.service-menu ul {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+@media (min-width: 600px) {
+    .service-menu ul {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (min-width: 992px) {
+    .service-menu ul {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+}
+
+.service-menu a {
+    display: block;
+    padding: 0.9rem 1rem;
+    border-radius: 8px;
+    background-color: var(--forest-green);
+    color: #FFFFFF;
+    font-weight: bold;
+    text-decoration: none;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.service-menu a:hover,
+.service-menu a:focus-visible {
+    background-color: var(--sage-green);
+    color: var(--forest-green);
+}
+
+.service-menu a:focus-visible {
+    outline: 3px solid var(--sage-dark);
+    outline-offset: 3px;
+}
+
+/* 7c. Services page: each service section */
+.service-section {
+    --service-pad: 1.25rem;
+    padding: 0 var(--service-pad) 1.5rem;
+    border: 1px solid var(--border-color);
+    overflow: hidden;
+}
+
+/* Coloured title bar, stretched edge to edge */
+.service-section h2 {
+    margin: 0 calc(-1 * var(--service-pad)) 1.25rem;
+    padding: 1rem var(--service-pad);
+    border-left: 6px solid var(--sage-green);
+    background-color: var(--forest-green);
+    color: #FFFFFF;
+    font-size: 1.4rem;
+}
+
+.service-section h3 {
+    margin: 1.25rem 0 0.5rem;
+    color: var(--forest-green);
+    font-size: 1.1rem;
+}
+
+.service-section p,
+.service-section li {
     line-height: 1.8;
 }
 
-.service-detail li {
-    margin-bottom: 10px;
+.service-points {
+    margin: 0 0 1rem;
+    padding-left: 1.25rem;
+}
+
+.service-points li {
+    margin-bottom: 0.5rem;
+}
+
+.service-points li p {
+    margin: 0.25rem 0 0;
 }
 
 /* 8. Areas we cover */
@@ -272,6 +349,11 @@ body {
     text-align: center;
 }
 
+.contact-section a {
+    color: var(--forest-green);
+    font-weight: bold;
+}
+
 .contact-buttons {
     display: flex;
     align-items: center;
@@ -300,16 +382,19 @@ body {
 }
 
 .contact-email a:hover {
-    color: #2E7052;
+    color: var(--mid-green);
 }
 
-.email-button {
+.email-button,
+.contact-section a.email-button {
     background-color: var(--forest-green);
     color: #FFFFFF;
 }
 
-.email-button:hover {
-    background-color: #2E7052;
+.email-button:hover,
+.contact-section a.email-button:hover {
+    background-color: var(--mid-green);
+    color: #FFFFFF;
 }
 
 /* 11. Footer */
@@ -345,7 +430,7 @@ body {
 
 .footer-column p {
     margin-bottom: 12px;
-    color: #D5DFE9;
+    color: var(--footer-text);
 }
 
 .footer-column ul {
@@ -367,16 +452,10 @@ body {
     color: var(--sage-green);
 }
 
-.availability {
+.footer-column .availability {
     margin-top: 20px;
-    color: var(--sage-green) !important;
+    color: var(--sage-green);
     font-weight: bold;
-}
-
-.business-hours {
-    margin: 0;
-    padding: 0;
-    list-style: none;
 }
 
 .business-hours li {
@@ -384,7 +463,7 @@ body {
     justify-content: space-between;
     gap: 12px;
     margin-bottom: 10px;
-    color: #D5DFE9;
+    color: var(--footer-text);
     font-size: 13px;
 }
 
@@ -397,13 +476,13 @@ body {
     max-width: 1150px;
     margin: 35px auto 0;
     padding-top: 20px;
-    border-top: 1px solid #526477;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
     text-align: center;
 }
 
 .footer-bottom p {
     margin: 0;
-    color: #D5DFE9;
+    color: var(--footer-text);
     font-size: 14px;
 }
 
@@ -424,10 +503,6 @@ body {
     color: var(--text-color);
     font-size: 16px;
     line-height: 1.8;
-}
-
-.about-section .button {
-    margin-top: 15px;
 }
 
 /* 13. Why choose us */
@@ -499,11 +574,6 @@ body {
     margin-bottom: 30px;
     color: var(--text-color);
     text-align: center;
-}
-
-.contact-section a {
-    color: var(--forest-green);
-    font-weight: bold;
 }
 
 .enquiry-section form {
@@ -579,7 +649,7 @@ body {
 }
 
 .enquiry-section button.button:hover {
-    background-color: #2E7052;
+    background-color: var(--mid-green);
     color: #FFFFFF;
 }
 
@@ -613,7 +683,7 @@ body {
 }
 
 /* 17. Responsive layouts */
-@media (max-width: 700px) {
+@media (max-width: 900px) {
     .footer-container {
         grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 30px 20px;
@@ -629,10 +699,6 @@ body {
         gap: 15px;
     }
 
-    .hero-image {
-        height: 250px;
-    }
-
     .introduction {
         padding: 40px 20px;
     }
@@ -646,6 +712,13 @@ body {
         padding: 22px;
     }
 
+    /* Must stay after .content-section so it wins on phones */
+    .service-section {
+        --service-pad: 1rem;
+        margin: 20px 15px;
+        padding: 0 var(--service-pad) 1.25rem;
+    }
+
     .service-list,
     .area-list,
     .benefit-grid {
@@ -654,11 +727,6 @@ body {
 
     .service-button {
         min-height: 65px;
-    }
-
-    .service-detail {
-        margin: 20px 15px;
-        padding: 23px;
     }
 
     .contact-buttons {
