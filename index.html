@@ -356,10 +356,14 @@
         <!-- Copyright -->
         <div class="footer-bottom">
 
-            <p>
-                &copy; 2026 VLP Electricals Ltd.
-                All rights reserved.
-            </p>
+           <p>
+    &copy; <span id="year">2026</span> VLP Electricals Ltd.
+    All rights reserved.
+</p>
+
+<script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+</script>
 
         </div>
 
